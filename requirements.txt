@@ -1,7 +1,7 @@
 # Main dependencies
 python-telegram-bot==22.5
 aiohttp==3.13.2
-python-dotenv==1.2.1
+python-dotenv==1.2.2
 openai==2.11.0
 gspread==6.2.1
 google-auth==2.43.0
